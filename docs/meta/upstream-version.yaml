@@ -1,16 +1,16 @@
-last_check: '2026-11-28'
+last_check: '2026-11-29'
 sources:
   github:
     repo: openclaw/openclaw
     url: https://github.com/openclaw/openclaw
-    last_known_version: 2026.11.10
-    last_known_release_date: '2026-11-25'
-    last_known_beta_version: 2026.12.1-beta.1
-    last_known_beta_release_date: '2026-11-28'
+    last_known_version: 2026.11.12
+    last_known_release_date: '2026-11-29'
+    last_known_beta_version: 2026.12.1-beta.2
+    last_known_beta_release_date: '2026-11-29'
     last_known_alpha_version: 2026.6.19-alpha.2
     last_known_alpha_release_date: '2026-06-19'
-    last_known_prerelease_tag: v2026.12.1-beta.1
-    last_known_prerelease_tag_date: '2026-11-28'
+    last_known_prerelease_tag: v2026.12.1-beta.2
+    last_known_prerelease_tag_date: '2026-11-29'
     permanent: true
     check_methods:
       releases_api: gh api repos/openclaw/openclaw/releases/latest
@@ -25,7 +25,7 @@ sources:
   npm:
     package: openclaw
     url: https://www.npmjs.com/package/openclaw
-    last_known_version: 2026.11.11
+    last_known_version: 2026.11.12
     last_known_extended_stable: 2026.10.34
     last_known_extended_stable_date: '2026-11-26'
     permanent: true
@@ -35,9 +35,9 @@ sources:
   hermes_agent:
     repo: NousResearch/hermes-agent
     url: https://github.com/NousResearch/hermes-agent
-    last_known_version: 0.23.4
-    last_known_tag: v0.23.4
-    last_known_release_date: '2026-11-24'
+    last_known_version: 0.23.5
+    last_known_tag: v0.23.5
+    last_known_release_date: '2026-11-28'
     permanent: true
     check_methods:
       releases_api: gh api repos/NousResearch/hermes-agent/releases/latest
@@ -69,7 +69,7 @@ sources:
       tracks: lifecycle hooks, event hooks, automation (migrated from /hooks)
 installed:
   local_cli_version: 2026.11.4
-  checked_at: '2026-11-28T04:00:00+01:00'
+  checked_at: '2026-11-29T04:00:00+01:00'
   upgraded_from: 2026.10.6
   upgraded_at: '2026-11-19T05:30:00+01:00'
   hermes_version: 0.23.3
@@ -78,16 +78,16 @@ installed:
   hermes_local_commit_equals_tag: v0.23.3
   hermes_local_commit_date: '2026-11-19'
   hermes_upgraded_at: '2026-11-22T08:15:44+01:00'
-  hermes_main_behind: 2435
-upgrade_notes: '2026-11-28 monitor run 04:00 CET + KB fold 07:40 CET, full live re-verification (gh api releases per_page=15 + beta body IN FULL, advisories p1/p2 entrambi i repo + global GHSA-mrhx, npm dist-tags/versions/time sort -V/deps zod su 4 versioni, local git fetch/describe/rev-list identity/ls-remote salvage/PR 160298 live, systemctl + journalctl 24h, blog href listing, docs key_pages HTTP x8, clawhub via npm, upstream CHANGELOG index raw + Unreleased, tag ref + compare 11.10...11.11). EVENTO NOTTE 1: NUOVA BETA v2026.12.1-beta.1 GH 2026-11-28T00:21:04Z (01:21 CET; npm 27/11 22:56:55Z, npm-first anche per la beta), primo tag linea 2026.12, 1891 PR verificati verbatim sul body; highlights: update Gateway senza stop (prepared releases + resident launcher), prompt-cache reuse cross-route + auto-compaction 85% context, Lean Gateways (worker condiviso + memory budget, riduce pressione small machine), ClawHub catalog browse per categoria, Session Share WSS; ~45 deprecation doctor-* con deadline 2026-11-29/11-30/12-01 (dmPolicy/allowFrom, TTS aliases, MCP transport/timeout, gateway.bind, cron delivery.to) = config-level migrabili via doctor, impatto runtime nostro ZERO (agent runtime = Hermes), materiale KB /releases. EVENTO NOTTE 2 (KB-FOLD CATCH, blind window monitor 04:00 -> fold 07:40): NUOVO STABLE 2026.11.11 NPM-FIRST, npm publish 2026-11-28T04:05:49Z (05:05:49 CET = 1h05m DOPO il check monitor, ~2h30m prima del fold): dist-tag latest -> 2026.11.11 MOVED, tag git v2026.11.11 STAGED (5a26c348), MA GH release page 404 + releases/latest ancora v2026.11.10 + CHANGELOG index upstream senza 11.11 + raw CHANGELOG/2026.11.11.md 404 = pagina GH pending (propagation npm-first, pattern 09-18/09-29), NON ritrattazione (nessuna verifica live precedente della pagina 11.11); compare v2026.11.10...v2026.11.11 = 134 commit (files 300 = cap API, non conteggio affidabile); body da leggere IN FULL al prossimo run appena la pagina va live. RETTIFICHE FOLD sul contesto draft: stables-behind 6 -> 7 (11.5..11.11, recount npm versions sort -V), HOP TARGET SLITTA 11.10 -> 11.11 (zod 11.11 ships 4.6.7 verificato live su deps: GHSA-mrhx chiude anche a 11.11), GO resta 12th run (monotonic 11th ieri, draft e fold stesso giorno). npm: beta dist-tag -> 2026.12.1-beta.1 MOVED; extended-stable 2026.10.34 INVARIATA; pagina GH 11.11 pending. Local CLI 2026.11.4 (d843d6a) invariato day 9, zod locale 4.6.5 esposto day 9, 4.6.5 anche su extended 10.34. SECURITY: zero nuovi advisories entrambi i repo (newest openclaw GHSA-pw3x 11-19T02:01:59Z range >= 2026.9.2 < 2026.10.33 -> locale 11.4 fuori; hermes GHSA-p22p unica 11-19 range < 0.23.2 -> locale 0.23.3 fuori); severity visibile 52h/43m/5l = 100 con sum == page items; pagination break p1==p2==100 PERSISTE day 29 (riferita dal draft stavolta: streak di 3 omissioni consecutive INTERROTTA, il monitor ora la riporta); terze parti Check Point CPAI-2026-17985 (22 Nov, versioni storiche 2026.2.x/3.x fuori dal nostro 11.4) + CSA SG ad-2026-005 (generico) = nessun impatto (monitor-reported, non riverificate); zod global invariato (updated 2026-10-23). HERMES: v0.23.4 invariata 4th day, locale 0.23.3 == tag (describe --exact-match, commit caafe5389ae5); drift REALIGN al fold post-fetch: behind-tag 1143 + main-past-tag 1292 = behind-main 2435 IDENTITA ESATTA (draft 04:00: 1143+1279=2422 self-consistente ma +13 commit in 3h40m; tip main d71a65744c 04:35:57Z 11-28, PR 154578 appimage). CANARY: cadence intatta, ultimo canary.20261127T064803Z-v0.23.4 = base v0.23.4 3rd day (draft 4th = off-by-one vs convenzione 11-26 2nd day, corretto); canary 11-28 atteso ~06:44-06:56Z = DOPO il fold 07:40, pre-due NON break (pattern 11-25 riconfermato). RETTIFICA KB sul draft (claim negativo falsificato live): branch salvage/160298-telegram-flush-rehold NON rimosso dal remote (draft claim RIMOSSO = wrong: ls-remote live 07:40 lo mostra ancora, sha 56dcad72; famiglia blind-source-negative 11-22 estesa ai claim di rimozione), PR #160298 fix(gateway) re-hold buffered Telegram events su pre-accept failures ANCORA OPEN (updated 27/11 02:49:36Z, rebase in corso, fix NON atterrata) -> fix Telegram resta in attesa. GATEWAY: attivo dal 25 14:16:27 CET, ~65h al fold (draft ~62h al check 04:00 corretto: 61h44m), zero restart/SIGTERM/crash; journal 24h: transient Telegram 02:11-02:12 (3a notte consecutiva, pattern benigno coerente con PR 160298 aperta) + blocked unauthorized user 03:00 + tool_executor cron noise (read_file not-found, script-execution block, skill_manage) = rumore cron, non guasti. BLOG: fermo 11-24 (a-year-of-the-claw + shellbench, href listing). DOCS: key_pages 8/8 HTTP 200, nessuna migrazione. ClawHub npm 0.27.0 invariato. Zero BREAKING markers ultimi 100 commit main openclaw (grep live). GO: openclaw hop 11.11 (target slittato da 11.10 per la stable npm-first) + hermes 0.23.4, standard procedure.'
+  hermes_main_behind: 2911
+upgrade_notes: '2026-11-29 monitor run 04:00 CET + KB fold 07:45 CET, full live re-verification (gh api releases per_page=15 FIRST + releases/latest, npm dist-tags/versions/time sort -V + zod deps su 5 versioni, advisories p1+p2 entrambi i repo + global GHSA-mrhx, local git fetch/describe/rev-list identity post-fetch, PR 160298 hermes live + compare v0.23.4...v0.23.5, systemctl ActiveEnter + journalctl 24h, blog href listing, key_pages spot, raw CHANGELOG 11.11/11.12 + Unreleased, body IN FULL 11.11 e 11.12). EVENTO FOLD 1 (BLIND WINDOW 04:00->07:45, lezione 11-16 paginated-list-first): NUOVO STABLE 2026.11.12, npm publish 2026-11-29T05:42:01Z (06:42 CET = 2h42m dopo il check monitor), GH release page live 05:53:09Z (06:53 CET), releases/latest gia puntata, prerelease false. Body IN FULL 24.297 char: 93 in-range PR (audited record, range v2026.11.11..4cbfa25), ZERO breaking (grep 0), release SHA d8f98b6c; highlights: live chats mantengono la risposta della prima richiesta quando arriva un secondo messaggio (#206412), Codex workers riusati rispondono sui turni successivi, Matrix prima risposta cifrata post-restart + WhatsApp resiliente a decrypt fallita (#206491/#206815), update health via Tailscale Serve/Funnel (#205443), Git update cattura DB piu vecchi durante upgrade 9.37 e rifiuta backup incompleti, scheduled tasks non riportano successo quando il tool viene solo stampato senza eseguirlo (#206441), GPT-6.1 Terra (#207047), switch canale Git->npm (#204835); ~45 deprecation doctor-* review date 2026-11-29/30 e 12-01 (stessa famiglia beta.1, compat review non removal, impatto runtime nostro zero = agent runtime Hermes). CHANGELOG/2026.11.12.md raw 404 + docs /releases/2026.11.12 404 = propagation pending (pattern 11.11 ieri, ri-verificare domani). EVENTO FOLD 2: BETA 2026.12.1-beta.2 NPM-FIRST, npm 2026-11-29T03:45:32Z (04:45 CET = 45 min dopo il check monitor), dist-tag beta MOVED, GH page ASSENTE dalla paginated list = pending propagation, watch signal non target. EVENTO MONITOR 1 (confermato live al fold): STABLE 2026.11.11 pagina live 01:48 CET 11-29, body 134 commits / 100 PR / 40 contributori verbatim (draft 100 PR / 34 direct = parafrasi coerente 134-100), raw CHANGELOG 11.11 200 (36.793 char) + docs page 200. EVENTO MONITOR 2 (confermato): hermes v0.23.5 stable GH pub 11-28 03:20:13Z (blind window ~20 min post-run di ieri), tag v0.23.5 = a428f5344f77 (commit deref), compare v0.23.4...v0.23.5 = 1277 commit totali (body: 338 PR / 1.262 non-merge / 1.146 file, draft fedele); PR #160298 fix(gateway) re-hold buffered Telegram events VERIFICATA OPEN al fold (updated 11-27 02:49:36Z, non merged, 0 commit nel compare) -> fix Telegram resta in attesa. RETTIFICHE FOLD sul contesto draft: stables-behind 7 -> 8 (11.5..11.12 sort -V, 11.12 landed in blind window), hermes behind-main 2840 -> 2911 live post-fetch (behind-tag v0.23.5 2420 + main-past-tag 491 = 2911 IDENTITA ESATTA; draft 2420+420=2840 self-consistente alle 04:00, +71 commit in 3h45m = drift normale, classificato stale-window non wrong), twins resynced 2911/2911, hop target slitta 11.11 -> 11.12 (zod 4.6.7 verificato live anche a 11.12). ADVISORIES: zero nuovi entrambi i repo (newest GHSA-pw3x 11-19T02:01:59Z invariato, range >= 2026.9.2 < 2026.10.33 -> locale 11.4 fuori; hermes GHSA-p22p unica, < 0.23.2 -> locale 0.23.3 fuori), severity visibile 52h/43m/5l = 100 sum == page items, PAGINATION BREAK p1==p2 PERSISTE day 30 (first/last GHSA identici, verificato dal fold) MA il draft di oggi lo ha OMESSO di nuovo (il giorno dopo la ripresa di ieri): omissione ricorrente da monitorare. zod global GHSA-mrhx (< 4.6.6 high, updated 10-23) invariato; 11.12/11.11/11.10 chiudono (4.6.7), LTS 10.34 esposta (4.6.5), locale 11.4 esposto day 10. LOCAL: openclaw 2026.11.4 (d843d6a) invariato day 10; hermes 0.23.3 == tag v0.23.3 (describe exact, caafe5389ae5). CANARY: ultimo canary.20261128T064458Z-v0.23.5 = base MOSSA su v0.23.5 1st day; canary 11-29 atteso ~07:44-07:56 CET = DOPO il fold = pre-due timing artifact NON break (pattern 11-25 riconfermato). GATEWAY: restart amministrativo ieri 14:28:00 CET verificato (ActiveEnterTimestamp), uptime ~17h al fold, transient Telegram 00:48 4a notte (pattern PR 160298 aperta) + tool_executor cron noise (read_file not-found monitor, script-execution block, patch mismatch altro job, jq fold) = rumore cron, zero fault. BLOG fermo 11-24 (a-year-of-the-claw + shellbench). Key_pages 8/8 (monitor, spot fold /releases/2026.11.11 200). UNRELEASED: setup --baseline senza file starter (behavior change), strict:false tools OpenAI routes, memory keyword fallback (200 letto). Zero sessioni ready -> SKIP, zero docs/index churn. GO: hop 11.12 + hermes 0.23.5, standard procedure.'
 github:
-  last_known_version: 2026.11.10
-  last_known_release_date: '2026-11-25'
+  last_known_version: 2026.11.12
+  last_known_release_date: '2026-11-29'
   last_known_extended_stable: 2026.10.34
-  last_known_beta_version: 2026.12.1-beta.1
-  last_known_beta_release_date: '2026-11-28'
+  last_known_beta_version: 2026.12.1-beta.2
+  last_known_beta_release_date: '2026-11-29'
 hermes_agent:
-  last_known_version: 0.23.4
-  last_known_tag: v0.23.4
-  last_known_release_date: '2026-11-24'
-  main_ahead_of_local_head: 2435
+  last_known_version: 0.23.5
+  last_known_tag: v0.23.5
+  last_known_release_date: '2026-11-28'
+  main_ahead_of_local_head: 2911
