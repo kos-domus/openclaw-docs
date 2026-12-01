@@ -1,16 +1,16 @@
-last_check: '2026-11-30'
+last_check: '2026-12-01'
 sources:
   github:
     repo: openclaw/openclaw
     url: https://github.com/openclaw/openclaw
-    last_known_version: 2026.11.12
-    last_known_release_date: '2026-11-29'
-    last_known_beta_version: 2026.12.1-beta.2
-    last_known_beta_release_date: '2026-11-29'
+    last_known_version: 2026.11.13
+    last_known_release_date: '2026-12-01'
+    last_known_beta_version: 2026.12.1-beta.3
+    last_known_beta_release_date: '2026-11-30'
     last_known_alpha_version: 2026.6.19-alpha.2
     last_known_alpha_release_date: '2026-06-19'
-    last_known_prerelease_tag: v2026.12.1-beta.2
-    last_known_prerelease_tag_date: '2026-11-29'
+    last_known_prerelease_tag: v2026.12.1-beta.3
+    last_known_prerelease_tag_date: '2026-11-30'
     permanent: true
     check_methods:
       releases_api: gh api repos/openclaw/openclaw/releases/latest
@@ -25,7 +25,7 @@ sources:
   npm:
     package: openclaw
     url: https://www.npmjs.com/package/openclaw
-    last_known_version: 2026.11.12
+    last_known_version: 2026.11.13
     last_known_extended_stable: 2026.10.34
     last_known_extended_stable_date: '2026-11-26'
     permanent: true
@@ -69,7 +69,7 @@ sources:
       tracks: lifecycle hooks, event hooks, automation (migrated from /hooks)
 installed:
   local_cli_version: 2026.11.4
-  checked_at: '2026-11-30T04:00:00+01:00'
+  checked_at: '2026-12-01T04:00:00+01:00'
   upgraded_from: 2026.10.6
   upgraded_at: '2026-11-19T05:30:00+01:00'
   hermes_version: 0.23.3
@@ -78,16 +78,16 @@ installed:
   hermes_local_commit_equals_tag: v0.23.3
   hermes_local_commit_date: '2026-11-19'
   hermes_upgraded_at: '2026-11-22T08:15:44+01:00'
-  hermes_main_behind: 3037
-upgrade_notes: '2026-11-30 monitor run 04:00 CET (lunedi, daily + weekly), full live re-verification (gh api releases per_page=15 FIRST + releases/latest entrambi i repo, npm dist-tags/versions sort -V + zod deps su 11.12/10.34, advisories p1+p2 entrambi i repo + global GHSA-mrhx, local git fetch/describe/rev-list identity post-fetch, PR 160298 live in compare v0.23.4...v0.23.5 E v0.23.5...main, systemctl ActiveEnter + journalctl 24h, blog listing, key_pages spot x10, raw CHANGELOG 11.12 + Unreleased). NESSUNA NUOVA RELEASE dal fold 07:45 CET 11-29: stable 2026.11.12, beta 2026.12.1-beta.2, extended 2026.10.34 tutte confermate invariate. PROPAGAZIONE COMPLETATA: CHANGELOG/2026.11.12.md HTTP 200 (36.535 char, prima 404) + docs /releases/2026.11.12 HTTP 200; GH page beta.2 atterrata 11-29 18:58:37Z (npm-first 03:45:32Z, lag ~15h, pattern npm-first consolidato). Changelog 11.12: 89 PR / 30 direct commits / 38 contributori, zero breaking (grep breaking = 1 falso positivo, fix Codex sign-in links). Unreleased: +1 nuovo fix Control UI automation editor flush (#172176) oltre ai 3 noti (setup --baseline, strict:false, memory keyword fallback). hermes: v0.23.5 invariata, no v0.23.6; canary DOPPIO ieri (06:45 + extra 16:15 UTC, base v0.23.5); main tip 64a0dbbcedd (plugin-catalog claude-subscription-directsdk 0.5.0). Delta locale: CLI 11.4 day 11, 8 stable dietro (11.5..11.12 sort -V), GO 14o run consecutivo; hermes behind-tag 2420 / behind-main 3037 (+197/24h, identita 2420+617=3037). Sicurezza: zero nuove advisory; esposizione residua = solo zod 4.6.5 (11.12 = zod 4.6.7, hop chiude). Gateway: attivo dalle 14:28 CET 11-28 (~37.5h), zero restart; transient Telegram 5a notte (02:13 CET, PR #160298 non atterrata nemmeno su main); utente 9227130602 bloccato 03:00:03 per il 2o giorno alla stessa ora (probe automatizzato). Weekly (lun 23->30): 6 stable openclaw + 4 beta + extended, 2 stable hermes, zero advisory nuove, zero upgrade locali (CLI day 4->11). ClawCon Shenzhen 4-6 dic fra 4 giorni. FOLD KB 07:30 CET lunedi: OGNI claim del draft verificato live (releases paginata + dist-tags + npm versions sort -V + zod deps 11.12/10.34 + advisories p1/p2 + hermes fetch/describe/rev-list + systemctl ActiveEnter + journalctl 24h + Unreleased + CHANGELOG 11.12 + docs page + canary via ls-remote date-stamp + PR 160298 + GO counter monotonic). TUTTO CONFERMATO: zero nuove release in blind window, propagazione 11.12 completata (CHANGELOG 200 con counters 89 PR / 30 direct / 38 contributors verbatim + docs page 200), identita hermes 2420+617=3037 ESATTA post-fetch (twins 3037/3037), 8 stables dietro sort -V, zod 4.6.7 su 11.12 / 4.6.5 su LTS e locale, GO 14o run consecutivo MONOTONIC (12->13->14 vs committed notes + report monitor), uptime base 14:28 11-28 aritmetica corretta (~41h al fold). INTEGRAZIONI/RETTIFICHE FOLD (3): (1) PAGINATION BREAK p1==p2 PERSISTE day 31 (first/last GHSA identici, verificati con page= espliciti) MA il draft lo ha OMESSO ancora: 5a occorrenza, 2a consecutiva della streak ripresa (solo 11-28 lo aveva riportato) - la verifica daily resta a carico del fold; (2) journal 24h: oltre a transient Telegram 5a notte (effettivo 02:10:53-02:11:21) e utente 9227130602 bloccato 03:00:03 (verbatim), il grep e dominato dal rumore tool_executor dei cron notturni (read_file not-found, script-execution/heredoc block, execute_code block, web_extract firecrawl fail) = cron noise non fault: caratterizzazione draft incompleta (recurrence); (3) timestamp transient del draft 02:13 vs 02:10:53 reale (minor, evento confermato). Nota strutturale: report monitor ora quotidiani (memories/reports/release-monitor/ 11-25..11-30, esterni al repo, non tracciarli qui). Zero sessioni ready -> SKIP, zero docs/index churn.'
+  hermes_main_behind: 4104
+upgrade_notes: '2026-12-01 monitor run 04:00 CET (martedi daily), full live re-verification (gh api releases paginated per_page=15 FIRST + releases/latest + releases/tags su 11.13 e beta.3, npm dist-tags/versions/time sort -V + zod/engines su 11.13, advisories p1 entrambi i repo + global GHSA-mrhx + npm zod, local git fetch/describe/rev-list identity post-fetch, PR 160298 live, systemctl ActiveEnter + journalctl 24h, blog listing ordine+date, key_pages spot + sitemap, tag CHANGELOG 11.13 raw + Unreleased). NUOVA STABLE NEL BLIND WINDOW: v2026.11.13 npm 2026-12-01T01:20:26Z (02:20 CET) + GH page 01:34:06Z (lag ~14min) — patch reliability RECORD MESE: body 57.398 char, 731 unique PR refs / 44 direct commits / 105 contributori, ZERO breaking (grep 0 body, 0 last-100 main), zod 4.6.7 npm-verified -> hop chiude GHSA-mrhx. NUOVA BETA 2026.12.1-beta.3 npm 11-30 21:00:46Z / GH 21:45:01Z (stesso pool PR della 11.13 promosso su entrambi i canali). PROPAGAZIONE PENDING: CHANGELOG/2026.11.13.md 200 SUL TAG (56.298 char) ma main index 11.12-top + docs /releases/2026.11.13 404 (attesa entro prossimo run, pattern consueto). Unreleased: 6 item — setup --baseline duplicato (gia spedito in 11.13, voce non prunata), strict:false + memory keyword + flush #172176 genuinamente pending (grep-verified NON in 11.13), +2 NEW (Google AI Ultra last-day notice, Google models-outside-plan routing fix). hermes: v0.23.5 invariata, npm 0.23.5; v0.23.6 IN PIPELINE (rc.1 11-28 abbandonata, rc.2 11-29 20:37 abbandonata 22:50, 582 commit su v0.23.5 al cut); main SPRINT: 967 commit il 30-11 (vs 126 il 29-11), 1103 ultime 32h, canary 5x il 30-11 + 1 oggi 02:44 (cadence giornaliera -> 2-4h, pre-ClawCon). Delta locale: CLI 11.4 day 12, 9 stable dietro (11.5..11.13 sort -V sed-range), GO 15o run consecutivo; hermes behind-tag 2420 / behind-main 4097 (+1060/24h, identita 2420+1677=4097). Docs: key pages 8/8 200 (automation alla path /automation/hooks del tracker; legacy /automation-hooks 404 senza redirect, NESSUNA restructure; sezione automation granulare su sitemap tutte 200). Sicurezza: zero nuove advisory (openclaw newest pw3x 11-19, hermes 1 totale, zod npm latest 4.6.7). Gateway: attivo 11-28 14:28 CET (~61.5h), zero restart; transient Telegram 6a notte 02:14 CET (PR #160298 OPEN blocked update 11-27, fix nemmeno su main); utente 9227130602 bloccato 03:00:04 3o giorno stesso minuto. Blog fermo 11-24; ClawCon Shenzhen 4-6 dic fra 3 giorni. FOLD KB 07:40 CET martedi: OGNI claim verificato live (releases paginated per_page=15 FIRST + npm dist-tags/versions sort -V + zod deps 11.13 + advisories p1/p2 page= espliciti + hermes fetch/describe/rev-list post-fetch + systemctl ActiveEnter + journalctl 24h unfiltered + canary ls-remote date-stamp + PR 160298 live + docs pages spot + raw CHANGELOG/Unreleased su main + session tally anchored). TUTTO CONFERMATO: NUOVA STABLE v2026.11.13 live in lista paginata (npm 2026-12-01T01:20:26Z / GH 01:34:06Z, prerelease=false) + beta 2026.12.1-beta.3 (11-30 21:45:01Z); dist-tags latest 11.13 / beta beta.3 / ext 10.34 identici al draft; zod 4.6.7 su 11.13 npm-verified (hop chiude GHSA-mrhx); 9 stables dietro sort -V (11.5..11.13); zero nuove advisory (split pagina1 52/43/5 invariato, newest pw3x 11-19). RETTIFICHE/INTEGRAZIONI FOLD (5): (1) PAGINATION BREAK p1==p2 PERSISTE day 32 (first pw3x / last wp73 identici con page= espliciti) MA il draft lo ha OMESSO ancora: 6a occorrenza, 3a consecutiva (solo 11-28 lo riporto) - verifica daily a carico del fold; (2) hermes realign post-fetch: main +7 commit dal check monitor (tip 68a579f098 -> 8370b62b13), behind-main 4097 -> 4104, identita 2420+1684=4104 ESATTA, twins realignati 4104/4104; (3) PROPAGAZIONE 11.13 superseded: docs /releases/2026.11.13 ora 200 (404 al monitor) + CHANGELOG/2026.11.13.md su main 200 (propagazione completata entro il fold, pattern <24h rispettato); (4) Unreleased count: 7 bullet reali vs 6 dichiarati dal draft (tutti i contenuti presenti e confermati: AI Ultra notice, baseline dup, strict:false, Google routing+thinking suffix, memory keyword, flush #172176 + 1 bullet extra non elencato dal draft); (5) sprint hermes ricontato finestra 36h: 889 commit il 30-11 / 1118 ultime 36h vs draft 967/1103 (finestra/metodo conta diverso, claim sprint qualitativo CONFERMATO, delta minor class finestra). Conferme minori: PR 160298 OPEN updated 11-27 (merged false); gateway attivo 11-28 14:28:00 CET zero restart ~65h al fold (draft 61.5h alle 04:00 coerente); transient Telegram 6a notte 02:14:34 verbatim + blocco utente 9227130602 03:00:04 3o giorno stesso minuto; canary 5x 30-11 (06:58/14:04/16:23/21:20/23:29) + 1x oggi 02:44 via ls-remote date-stamp, rc.1/rc.2 v0.23.6 tags presenti (pipeline confermata); key pages spot configuration + automation/hooks 200; GO 15o run consecutivo MONOTONIC 12->13->14->15; CLI 11.4 day 12 invariata (d843d6a). Sessioni: 65 processed + 2 new + 1 draft(template) = 68 files tally anchored, ZERO ready -> SKIP, zero docs/index churn. memories/ untracked confermato esterno, non tracciato.'
 github:
-  last_known_version: 2026.11.12
-  last_known_release_date: '2026-11-29'
+  last_known_version: 2026.11.13
+  last_known_release_date: '2026-12-01'
   last_known_extended_stable: 2026.10.34
-  last_known_beta_version: 2026.12.1-beta.2
-  last_known_beta_release_date: '2026-11-29'
+  last_known_beta_version: 2026.12.1-beta.3
+  last_known_beta_release_date: '2026-11-30'
 hermes_agent:
   last_known_version: 0.23.5
   last_known_tag: v0.23.5
   last_known_release_date: '2026-11-28'
-  main_ahead_of_local_head: 3037
+  main_ahead_of_local_head: 4104
